@@ -6,7 +6,7 @@ Helper class to create exceptions.
 
 ## Inheritance Hierarchy
 System.Object<br />&nbsp;&nbsp;Plexdata.Utilities.Exceptions.Helpers.ExceptionHelper<br />
-**Namespace:**&nbsp;<a href="9f8e6ac3-2d72-e0e8-f9cf-8207ee2882ec">Plexdata.Utilities.Exceptions.Helpers</a><br />**Assembly:**&nbsp;Plexdata.Utilities.Exceptions (in Plexdata.Utilities.Exceptions.dll) Version: 1.0.1+df9d13ef6f9b7216ba6ccad2ee128ae397ac8625
+**Namespace:**&nbsp;<a href="9f8e6ac3-2d72-e0e8-f9cf-8207ee2882ec">Plexdata.Utilities.Exceptions.Helpers</a><br />**Assembly:**&nbsp;Plexdata.Utilities.Exceptions (in Plexdata.Utilities.Exceptions.dll) Version: 1.0.2+f6f510c5e3b98d1ebaf5a18f1b89b56e0a091dd9
 
 ## Syntax
 

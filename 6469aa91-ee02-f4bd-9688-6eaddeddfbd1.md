@@ -3,7 +3,7 @@
 
 Creates an exception for a specific parameter plus a user message.
 
-**Namespace:**&nbsp;<a href="76993fa4-6607-e9e4-c7be-6a63a52513b3">Plexdata.Utilities.Exceptions</a><br />**Assembly:**&nbsp;Plexdata.Utilities.Exceptions (in Plexdata.Utilities.Exceptions.dll) Version: 1.0.1+df9d13ef6f9b7216ba6ccad2ee128ae397ac8625
+**Namespace:**&nbsp;<a href="76993fa4-6607-e9e4-c7be-6a63a52513b3">Plexdata.Utilities.Exceptions</a><br />**Assembly:**&nbsp;Plexdata.Utilities.Exceptions (in Plexdata.Utilities.Exceptions.dll) Version: 1.0.2+f6f510c5e3b98d1ebaf5a18f1b89b56e0a091dd9
 
 ## Syntax
 
